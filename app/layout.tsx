@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { CONTENT } from "@/src/content";
-
 const barlowCondensed = localFont({
   src: "../public/assets/fonts/barlow-condensed-900.woff2",
   variable: "--barlow-condensed-font",
@@ -18,8 +16,8 @@ const outfit = localFont({
 });
 
 export const metadata: Metadata = {
-  title: CONTENT.page.title,
-  description: CONTENT.page.description,
+  title: "Nrith Jana | The Nocturne Engineer",
+  description: "Electronics and Communication Engineer exploring embedded intelligence, hardware innovation, and the invisible systems between signals.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

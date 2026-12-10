@@ -1,0 +1,79 @@
+{
+  "version": 5,
+  "name": "nrith-portfolio",
+  "request": "remove the style this project already follows and follow the style given below, but keep the fonts \n\n# Design a Premium ECE Engineer Portfolio — \"The Nocturne Engineer\"\n\nCreate a distinctive, high-end personal portfolio website for an Electronics and Communication Engineering (ECE) student / hardware engineer. The visual identity should be inspired by Vincent van Gogh's **The Starry Night**, reinterpreted through the lens of semiconductor engineering, embedded systems, circuit design, and scientific exploration.\n\n## 1. Core Creative Direction\n\nThe website should feel like an engineer's observatory at midnight — where electronics, mathematics, astronomy, and art intersect.\n\nBlend:\n- The expressive swirling brushwork and movement of Van Gogh's Starry Night.\n- The precision and structure of vintage engineering blueprints.\n- The tactile atmosphere of an old scientific journal.\n- The restrained sophistication of an editorial design portfolio.\n\nIt must look intentionally art-directed, sophisticated, personal, and handcrafted — NOT like a generic AI-generated developer portfolio.\n\n## 2. Color Palette\n\nBuild the entire visual identity around a nocturnal electronics-inspired palette:\n\n- Midnight navy: #071426 — primary background.\n- Deep Prussian blue: #102B4C — secondary surfaces.\n- Cobalt blue: #2456A4 — interactive accents.\n- Electric cyan: #65D9E8 — signal traces and highlights.\n- Warm Van Gogh yellow: #F6C85F — stars, important details, and emphasis.\n- Muted brass: #B99A5B — technical annotations.\n- Aged parchment: #E9DFC8 — primary text and editorial elements.\n\nUse yellow sparingly, like stars in a night sky. Cyan should represent active signals, not decorate every element. Avoid excessive gradients and neon glow.\n\n## 3. Visual Language\n\nCreate a custom visual system:\n- Subtle swirling, hand-painted sky textures inspired by Starry Night.\n- Fine engineering grid lines and blueprint annotations.\n- Hand-drawn circuit traces integrated into the composition.\n- Tiny star-like nodes representing electrical connections.\n- Oscilloscope waveforms and signal diagrams as visual accents.\n- Technical labels, component references, and coordinate-style annotations.\n- Carefully composed negative space.\n\nUse custom SVG illustrations and CSS textures where possible. Do not rely on generic stock images or random AI-generated technology illustrations.\n\n## 4. Hero Section\n\nCreate a cinematic opening screen.\n\nMain heading:\n\"Engineering the Invisible.\"\n\nSupporting text:\n\"I explore the intersection of electronics, embedded intelligence, and hardware innovation — turning abstract signals into tangible systems.\"\n\nInclude:\n- My name as a distinctive editorial wordmark.\n- A small designation: Electronics & Communication Engineer.\n- A hand-drawn circuit-board illustration that gradually transforms into a constellation.\n- A subtle animated waveform or signal pulse.\n- A clear \"Explore My Work\" link.\n- A secondary \"About Me\" link.\n\nThe background should evoke the movement of Starry Night, with carefully controlled swirling patterns and a few luminous stars.\n\nThe hero should feel atmospheric, not cluttered.\n\n## 5. About Section — The Engineer Behind the Circuits\n\nPresent the engineer as a curious builder and problem-solver.\n\nUse an editorial two-column layout:\n- Left: a personal introduction and engineering philosophy.\n- Right: a technical illustration combining a semiconductor die, constellation lines, and handwritten annotations.\n\nInclude a small section titled \"My Engineering Interests\":\n- Embedded Systems\n- Digital Electronics\n- VLSI and Semiconductor Design\n- PCB Design\n- Signal Processing\n- IoT and Hardware Prototyping\n\nAvoid generic skill bars and percentage-based proficiency indicators.\n\n## 6. Projects Section — Constellations of Ideas\n\nTreat every project as a star in an engineering constellation.\n\nCreate visually distinctive project entries with:\n- Project name.\n- Problem statement.\n- Engineering approach.\n- Hardware and software stack.\n- My contribution.\n- Technical outcomes.\n- GitHub and documentation links.\n\nUse dark editorial project cards with subtle blueprint borders. Each project should have a small, relevant technical diagram or schematic-style illustration.\n\nFeature detailed project case studies rather than shallow cards.\n\nSuggested project categories:\n- Embedded Systems\n- Microcontrollers\n- FPGA and Digital Logic\n- PCB Design\n- Communication Systems\n- Hardware Prototypes\n\nDo not invent projects, specifications, awards, or achievements. Use editable placeholders wherever information is missing.\n\n## 7. Technical Skills — The Instrument Panel\n\nDisplay skills as a carefully organized technical instrument panel.\n\nGroup them into:\n- Hardware Design\n- Embedded Development\n- Programming\n- Electronics and Communication\n- Engineering Tools\n\nUse small technical labels, component-like visual markers, and clean typography.\n\nAvoid progress bars, arbitrary percentages, and excessive icon collections.\n\n## 8. Experience and Education — Engineering Logbook\n\nPresent education, internships, workshops, certifications, and experience as entries in a vintage engineering field log.\n\nUse a vertical timeline resembling a circuit trace, with small nodes and restrained annotations.\n\nKeep the information readable and factual.\n\n## 9. Contact Section — Establish a Connection\n\nEnd the website with a memorable closing section.\n\nHeadline:\n\"Every great idea begins with a signal.\"\n\nInclude:\n- Email contact.\n- LinkedIn.\n- GitHub.\n- Resume link.\n\nUse a constellation-inspired contact graphic with subtle circuit connections.\n\n## 10. Typography\n\nUse an intentional typographic pairing:\n- Elegant serif display font such as Cormorant Garamond or DM Serif Display for major headings.\n- Clean sans-serif such as Inter or Manrope for body text.\n- Monospace such as IBM Plex Mono for technical labels, measurements, and annotations.\n\nUse restrained typography, generous spacing, and a strong visual hierarchy.\n\n## 11. Motion and Interaction\n\nAnimations should feel organic and deliberate:\n- Slow-moving star particles.\n- Gentle SVG brushstroke movement.\n- Circuit paths that illuminate when projects enter the viewport.\n- Subtle signal pulses.\n- Smooth section transitions.\n- Small interactive details on project cards.\n\nRespect reduced-motion preferences. Keep animations lightweight and avoid unnecessary parallax.\n\n## 12. Technical and Responsive Requirements\n\n- Build a fully responsive website.\n- Prioritize mobile, tablet, and desktop layouts.\n- Use reusable components and clean code.\n- Ensure accessibility and keyboard navigation.\n- Optimize images, animations, and loading performance.\n- Use semantic HTML and proper metadata.\n- Include functional navigation and working external links.\n\n## 13. Strict Anti-AI-Slop Rules\n\nDO NOT:\n- Use generic purple-blue gradients.\n- Use excessive glassmorphism.\n- Use random floating 3D spheres.\n- Use generic AI-generated robot or circuit-board images.\n- Put glowing borders around every component.\n- Use oversized rounded cards everywhere.\n- Use meaningless technical jargon.\n- Use fake statistics, fake project metrics, or fabricated experience.\n- Make every section look like a dashboard.\n\nDO:\n- Create a distinctive art direction.\n- Use asymmetrical editorial layouts.\n- Incorporate custom technical illustrations.\n- Balance expressive artwork with engineering precision.\n- Make every visual element serve a purpose.\n- Preserve excellent readability and usability.\n\n## Final Design Goal\n\nThe finished portfolio should feel like **Van Gogh's Starry Night reimagined as the personal laboratory of an ambitious electronics engineer**.\n\nIt should communicate creativity, technical depth, curiosity, and craftsmanship.\n\nThe result should resemble a carefully designed digital exhibition — not a template, not a dashboard, and definitely not an AI-generated portfolio cliché.",
+  "target": {
+    "kind": "none"
+  },
+  "stack": "Next.js + TypeScript",
+  "status": "ready",
+  "note": "Ready: all 2 checks pass.",
+  "created_ms": 1796903149474,
+  "updated_ms": 1796905894979,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "`npm run build --if-present` passed.",
+      "artifacts": [],
+      "at_ms": 1796903432370
+    },
+    {
+      "round": 1,
+      "check": "own-tests",
+      "passed": true,
+      "similarity": null,
+      "note": "No tests ran: package.json has no `test` script to run.",
+      "artifacts": [],
+      "at_ms": 1796903432373
+    },
+    {
+      "round": 2,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "`npm run build --if-present` passed.",
+      "artifacts": [],
+      "at_ms": 1796905881124
+    },
+    {
+      "round": 2,
+      "check": "own-tests",
+      "passed": true,
+      "similarity": null,
+      "note": "No tests ran: package.json has no `test` script to run.",
+      "artifacts": [],
+      "at_ms": 1796905881137
+    }
+  ],
+  "agent_session": "01a25feb-bf39-7821-9e17-fb2ce6c8e1cd",
+  "agent_session_by": "codex",
+  "agent_session_deep": false,
+  "capture_deep": false,
+  "allowed_actions": [],
+  "last_reply": "I’m going to inspect the current app in Craft Anything, identify where the visual styling is defined, then update the relevant files, rebuild, and run `rebuild_check` to verify it.\nThe current page is already celestial, but its cool blueprint palette and geometric marks overpower the painterly reference. I’m shifting the visual system toward ultramarine, cobalt, ochre, and warm star-yellow, and adding hand-built SVG brush-stroke assets so the Van Gogh influence is visible in the hero, about, and project cards.\nThe visual pass is in place: the background now has layered swirling brush bands, the moon has painterly color variation, headings and cards carry warmer impasto-like contrast, and a new hand-drawn star SVG is part of the hero artwork. I’m building now and will correct any compile or lint issue before the final rebuild check.\nThe code compiled far enough to expose an environment-only Turbopack failure: the sandbox blocked Turbopack from binding its internal process port, not a page or TypeScript error. I’m rerunning the same production build with the required permission so the build can complete, then I’ll run Craft Anything’s `rebuild_check`.\nThe first retry found a stale/generated-build issue in Next’s webpack path (`--showConfig` is valid and TypeScript itself passes). I’m avoiding destructive cleanup and testing the project’s local Next binary directly, which removes the npm wrapper noise that can confuse this Next 16 build step.\nThe production build now completes successfully with webpack; the issue was Next 16’s TypeScript CLI compatibility in this workspace, while the standalone TypeScript check is clean. I’m running the requested Craft Anything `rebuild_check` against the project now.\nMade the portfolio more Van Gogh-inspired with swirling ultramarine textures, warmer ochre tones, painterly contrast, and a new hand-drawn star SVG asset. Rebuilt successfully and `rebuild_check` passed.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "app_in_root": true,
+  "start_files": [
+    ".git",
+    ".gitignore",
+    ".next",
+    "AGENTS.md",
+    "CONTENT.md",
+    "LICENSE",
+    "README.md",
+    "app",
+    "eslint.config.mjs",
+    "next-env.d.ts",
+    "next.config.ts",
+    "node_modules",
+    "package-lock.json",
+    "package.json",
+    "public",
+    "src",
+    "tsconfig.json"
+  ]
+}

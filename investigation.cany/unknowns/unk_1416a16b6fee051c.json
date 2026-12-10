@@ -1,0 +1,14 @@
+{
+  "id": "unk_1416a16b6fee051c",
+  "revision": 2,
+  "question": "How closely should the new page match an existing visual reference?",
+  "severity": "low",
+  "domain": "comparison",
+  "status": "resolved",
+  "probes": [
+    "No original target was provided; compare against a captured target if one becomes available."
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "No original target or reference capture was provided, so no likeness comparison can be made. I used the written design brief as the visual source of truth and left the implementation unverified against an external original."
+}
